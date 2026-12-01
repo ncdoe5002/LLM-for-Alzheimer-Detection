@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.zip
+**/patient_data/
+**/checkpoint-*/
+backend/llm/data/
+backend/llm/my_dataset/
+backend/llm/colab_package/data/
+frontend/settings.json
+~$*

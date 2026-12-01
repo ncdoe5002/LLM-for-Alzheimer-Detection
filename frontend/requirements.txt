@@ -1,0 +1,11 @@
+# Libraries for the tkinter GUI (tkinter and sqlite3 come with Python)
+pillow>=10.0         # show .jpg/.png images in tkinter
+requests>=2.31       # talk to the Colab LLM
+sounddevice>=0.4     # record from the microphone and play audio
+numpy>=1.26          # handle the recorded audio samples
+
+# Local speech-to-text (same as the cookie-theft-transcriber)
+faster-whisper>=1.1
+silero-vad>=5.1
+torch>=2.3
+av<16                # newer "av" versions break faster-whisper 1.2

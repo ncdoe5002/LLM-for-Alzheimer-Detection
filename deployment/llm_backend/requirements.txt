@@ -1,0 +1,8 @@
+# Colab already has PyTorch with CUDA - do not reinstall it
+transformers>=4.56
+peft>=0.17
+bitsandbytes>=0.45
+accelerate>=1.0
+fastapi
+uvicorn
+pyngrok
